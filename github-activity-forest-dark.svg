@@ -117,7 +117,7 @@
   <!-- Header -->
   <g transform="translate(60, 65)">
     <text x="0" y="0" class="title">HUSKYNARR'S GITHUB ACTIVITY</text>
-    <text x="0" y="24" class="subtitle">Theme: Forest • Total Contributions: 7,479 in the last year</text>
+    <text x="0" y="24" class="subtitle">Theme: Forest • Total Contributions: 7,510 in the last year</text>
   </g>
   <!-- Isometric Grid Tiles & Objects -->
   <g>
@@ -485,7 +485,8 @@
     <use href="#tile-1" x="1342" y="920" />
     <use href="#tile-0" x="1318" y="932" />
     <use href="#tile-0" x="1294" y="944" />
-    <use href="#tile-0" x="1462" y="884" />
+    <use href="#tile-1" x="1462" y="884" />
+    <use href="#tile-1" x="1438" y="896" />
     <ellipse cx="118" cy="310" rx="21.6" ry="10.8" fill="url(#tree-shadow)" />
     <path d="M 114.16,308 L 118,309.92 L 118,277.52000000000004 L 114.16,275.6 Z" fill="url(#redwood-trunk)" />
     <path d="M 118,309.92 L 121.84,308 L 121.84,275.6 L 118,277.52000000000004 Z" fill="#5D3320" />
@@ -1781,6 +1782,16 @@
           <ellipse cx="1292" cy="945" rx="4" ry="2" fill="url(#tree-shadow)" />
           <path d="M 1291,944 C 1291,942 1295,941 1296,944 C 1296,945 1293,945 1291,944 Z" fill="#78716c" />
         
+    <ellipse cx="1462" cy="886" rx="21.6" ry="10.8" fill="url(#tree-shadow)" />
+    <path d="M 1458.16,884 L 1462,885.92 L 1462,853.52 L 1458.16,851.6 Z" fill="url(#redwood-trunk)" />
+    <path d="M 1462,885.92 L 1465.84,884 L 1465.84,851.6 L 1462,853.52 Z" fill="#5D3320" />
+    <path d="M 1462,849.6800000000001 L 1465.84,851.6 L 1462,853.52 L 1458.16,851.6 Z" fill="#8C4F35" />
+  
+    <ellipse cx="1438" cy="898" rx="16.799999999999997" ry="8.399999999999999" fill="url(#tree-shadow)" />
+    <path d="M 1434.16,896 L 1438,897.92 L 1438,872.7199999999999 L 1434.16,870.8 Z" fill="url(#redwood-trunk)" />
+    <path d="M 1438,897.92 L 1441.84,896 L 1441.84,870.8 L 1438,872.7199999999999 Z" fill="#5D3320" />
+    <path d="M 1438,868.88 L 1441.84,870.8 L 1438,872.7199999999999 L 1434.16,870.8 Z" fill="#8C4F35" />
+  
   </g>
 
   <!-- Legend (Activity Level) -->
