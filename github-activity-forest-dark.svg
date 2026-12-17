@@ -117,7 +117,7 @@
   <!-- Header -->
   <g transform="translate(60, 65)">
     <text x="0" y="0" class="title">HUSKYNARR'S GITHUB ACTIVITY</text>
-    <text x="0" y="24" class="subtitle">Theme: Forest • Total Contributions: 7,620 in the last year</text>
+    <text x="0" y="24" class="subtitle">Theme: Forest • Total Contributions: 7,627 in the last year</text>
   </g>
   <!-- Isometric Grid Tiles & Objects -->
   <g>
@@ -488,7 +488,8 @@
     <use href="#tile-1" x="1462" y="884" />
     <use href="#tile-1" x="1438" y="896" />
     <use href="#tile-1" x="1414" y="908" />
-    <use href="#tile-0" x="1390" y="920" />
+    <use href="#tile-1" x="1390" y="920" />
+    <use href="#tile-1" x="1366" y="932" />
     <ellipse cx="118" cy="310" rx="21.6" ry="10.8" fill="url(#tree-shadow)" />
     <path d="M 114.16,308 L 118,309.92 L 118,277.52000000000004 L 114.16,275.6 Z" fill="url(#redwood-trunk)" />
     <path d="M 118,309.92 L 121.84,308 L 121.84,275.6 L 118,277.52000000000004 Z" fill="#5D3320" />
@@ -1799,10 +1800,16 @@
     <path d="M 1414,909.92 L 1417.84,908 L 1417.84,875.6 L 1414,877.52 Z" fill="#5D3320" />
     <path d="M 1414,873.6800000000001 L 1417.84,875.6 L 1414,877.52 L 1410.16,875.6 Z" fill="#8C4F35" />
   
-    
-          <ellipse cx="1388" cy="921" rx="4" ry="2" fill="url(#tree-shadow)" />
-          <path d="M 1387,920 C 1387,918 1391,917 1392,920 C 1392,921 1389,921 1387,920 Z" fill="#78716c" />
-        
+    <ellipse cx="1390" cy="922" rx="15.84" ry="7.92" fill="url(#tree-shadow)" />
+    <path d="M 1386.16,920 L 1390,921.92 L 1390,898.16 L 1386.16,896.24 Z" fill="url(#redwood-trunk)" />
+    <path d="M 1390,921.92 L 1393.84,920 L 1393.84,896.24 L 1390,898.16 Z" fill="#5D3320" />
+    <path d="M 1390,894.32 L 1393.84,896.24 L 1390,898.16 L 1386.16,896.24 Z" fill="#8C4F35" />
+  
+    <ellipse cx="1366" cy="934" rx="12.96" ry="6.48" fill="url(#tree-shadow)" />
+    <path d="M 1362.16,932 L 1366,933.92 L 1366,914.4799999999999 L 1362.16,912.56 Z" fill="url(#redwood-trunk)" />
+    <path d="M 1366,933.92 L 1369.84,932 L 1369.84,912.56 L 1366,914.4799999999999 Z" fill="#5D3320" />
+    <path d="M 1366,910.64 L 1369.84,912.56 L 1366,914.4799999999999 L 1362.16,912.56 Z" fill="#8C4F35" />
+  
   </g>
 
   <!-- Legend (Activity Level) -->
