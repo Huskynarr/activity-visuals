@@ -106,7 +106,7 @@
   <!-- Header -->
   <g transform="translate(60, 65)">
     <text x="0" y="0" class="title">HUSKYNARR'S GITHUB ACTIVITY</text>
-    <text x="0" y="24" class="subtitle">Theme: Island • Total Contributions: 10,343 in the last year</text>
+    <text x="0" y="24" class="subtitle">Theme: Island • Total Contributions: 10,565 in the last year</text>
   </g>
   <!-- Isometric Grid Tiles & Objects -->
   <g>
@@ -414,7 +414,7 @@
     <use href="#tile-1" x="1246" y="776" />
     <use href="#tile-3" x="1222" y="788" />
     <use href="#tile-1" x="1198" y="800" />
-    <use href="#tile-2" x="1174" y="812" />
+    <use href="#tile-1" x="1174" y="812" />
     <use href="#tile-1" x="1150" y="824" />
     <use href="#tile-1" x="1126" y="836" />
     <use href="#tile-1" x="1102" y="848" />
@@ -465,7 +465,7 @@
     <use href="#tile-1" x="1366" y="884" />
     <use href="#tile-3" x="1342" y="896" />
     <use href="#tile-1" x="1318" y="908" />
-    <use href="#tile-1" x="1294" y="920" />
+    <use href="#tile-2" x="1294" y="920" />
     <use href="#tile-2" x="1270" y="932" />
     <use href="#tile-1" x="1438" y="872" />
     <use href="#tile-1" x="1414" y="884" />
@@ -474,7 +474,8 @@
     <use href="#tile-2" x="1342" y="920" />
     <use href="#tile-2" x="1318" y="932" />
     <use href="#tile-3" x="1294" y="944" />
-    <use href="#tile-0" x="1462" y="884" />
+    <use href="#tile-1" x="1462" y="884" />
+    <use href="#tile-0" x="1438" y="896" />
     
           <path d="M 139.6,292.4 C 142.6,290.4 145.6,290.4 148.6,292.4 M 142,298.4 C 145,296.4 148,296.4 151,298.4" 
                 stroke="#ffffff" stroke-width="1.0" fill="none" opacity="0.4" />
@@ -785,19 +786,6 @@
         </g>
       
     <path d="M 1198,798 L 1199,800 L 1201,800 L 1199.5,801.2 L 1200,803 L 1198,801.8 L 1196,803 L 1196.5,801.2 L 1195,800 L 1197,800 Z" fill="#ef4444" stroke="#ffffff" stroke-width="0.3" />
-    <ellipse cx="1174" cy="813" rx="8" ry="4" fill="url(#island-shadow)" opacity="0.3" />
-        <!-- Trunk -->
-        <path d="M 1173,812 Q 1169.2,800 1166,788 L 1167,788 Q 1170.2,800 1175,812 Z" fill="#854d0e" />
-        <!-- Leaves -->
-        <g stroke="#166534" stroke-width="1.2" fill="none">
-          <path d="M 1166,788 Q 1153.2,791.2 1150,797.6" />
-          <path d="M 1166,788 Q 1178.8,791.2 1182,797.6" />
-          <path d="M 1166,788 Q 1159.6,778.4 1156.4,772" fill="#22c55e" fill-opacity="0.1" />
-          <path d="M 1166,788 Q 1172.4,778.4 1175.6,772" fill="#22c55e" fill-opacity="0.1" />
-          <path d="M 1166,788 Q 1151.6,784.8 1146.8,781.6" />
-          <path d="M 1166,788 Q 1180.4,784.8 1185.2,781.6" />
-        </g>
-      
     <path d="M 1126,834 L 1127,836 L 1129,836 L 1127.5,837.2 L 1128,839 L 1126,837.8 L 1124,839 L 1124.5,837.2 L 1123,836 L 1125,836 Z" fill="#ef4444" stroke="#ffffff" stroke-width="0.3" />
     <path d="M 1102,846 L 1103,848 L 1105,848 L 1103.5,849.2 L 1104,851 L 1102,849.8 L 1100,851 L 1100.5,849.2 L 1099,848 L 1101,848 Z" fill="#ef4444" stroke="#ffffff" stroke-width="0.3" />
     <ellipse cx="1246" cy="801" rx="8" ry="4" fill="url(#island-shadow)" opacity="0.3" />
@@ -985,6 +973,19 @@
         </g>
       
     <path d="M 1318,906 L 1319,908 L 1321,908 L 1319.5,909.2 L 1320,911 L 1318,909.8 L 1316,911 L 1316.5,909.2 L 1315,908 L 1317,908 Z" fill="#ef4444" stroke="#ffffff" stroke-width="0.3" />
+    <ellipse cx="1294" cy="921" rx="8" ry="4" fill="url(#island-shadow)" opacity="0.3" />
+        <!-- Trunk -->
+        <path d="M 1293,920 Q 1289.2,908 1286,896 L 1287,896 Q 1290.2,908 1295,920 Z" fill="#854d0e" />
+        <!-- Leaves -->
+        <g stroke="#166534" stroke-width="1.2" fill="none">
+          <path d="M 1286,896 Q 1273.2,899.2 1270,905.6" />
+          <path d="M 1286,896 Q 1298.8,899.2 1302,905.6" />
+          <path d="M 1286,896 Q 1279.6,886.4 1276.4,880" fill="#22c55e" fill-opacity="0.1" />
+          <path d="M 1286,896 Q 1292.4,886.4 1295.6,880" fill="#22c55e" fill-opacity="0.1" />
+          <path d="M 1286,896 Q 1271.6,892.8 1266.8,889.6" />
+          <path d="M 1286,896 Q 1300.4,892.8 1305.2,889.6" />
+        </g>
+      
     <ellipse cx="1270" cy="933" rx="8" ry="4" fill="url(#island-shadow)" opacity="0.3" />
         <!-- Trunk -->
         <path d="M 1269,932 Q 1265.2,920 1262,908 L 1263,908 Q 1266.2,920 1271,932 Z" fill="#854d0e" />
@@ -1107,10 +1108,6 @@
           <path d="M 1289.4,931.2 Q 1299.48,928.96 1302.8400000000001,926.72" />
         </g>
       
-    
-          <path d="M 1459.6,880.4 C 1462.6,878.4 1465.6,878.4 1468.6,880.4 M 1462,886.4 C 1465,884.4 1468,884.4 1471,886.4" 
-                stroke="#ffffff" stroke-width="1.0" fill="none" opacity="0.4" />
-        
   </g>
 
   <!-- Legend (Activity Level) -->
