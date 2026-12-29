@@ -117,7 +117,7 @@
   <!-- Header -->
   <g transform="translate(60, 65)">
     <text x="0" y="0" class="title">HUSKYNARR'S GITHUB ACTIVITY</text>
-    <text x="0" y="24" class="subtitle">Theme: Forest • Total Contributions: 10,565 in the last year</text>
+    <text x="0" y="24" class="subtitle">Theme: Forest • Total Contributions: 10,798 in the last year</text>
   </g>
   <!-- Isometric Grid Tiles & Objects -->
   <g>
@@ -460,8 +460,8 @@
     <use href="#tile-1" x="1366" y="836" />
     <use href="#tile-0" x="1342" y="848" />
     <use href="#tile-1" x="1318" y="860" />
-    <use href="#tile-3" x="1294" y="872" />
-    <use href="#tile-3" x="1270" y="884" />
+    <use href="#tile-2" x="1294" y="872" />
+    <use href="#tile-2" x="1270" y="884" />
     <use href="#tile-1" x="1246" y="896" />
     <use href="#tile-0" x="1222" y="908" />
     <use href="#tile-0" x="1390" y="848" />
@@ -476,7 +476,7 @@
     <use href="#tile-1" x="1366" y="884" />
     <use href="#tile-3" x="1342" y="896" />
     <use href="#tile-1" x="1318" y="908" />
-    <use href="#tile-2" x="1294" y="920" />
+    <use href="#tile-1" x="1294" y="920" />
     <use href="#tile-2" x="1270" y="932" />
     <use href="#tile-1" x="1438" y="872" />
     <use href="#tile-1" x="1414" y="884" />
@@ -486,7 +486,8 @@
     <use href="#tile-2" x="1318" y="932" />
     <use href="#tile-3" x="1294" y="944" />
     <use href="#tile-1" x="1462" y="884" />
-    <use href="#tile-0" x="1438" y="896" />
+    <use href="#tile-1" x="1438" y="896" />
+    <use href="#tile-1" x="1414" y="908" />
     <ellipse cx="118" cy="310" rx="11.2" ry="5.6" fill="url(#tree-shadow)" /><circle cx="118" cy="302" r="7" fill="url(#leaves-lvl2)" />
     <ellipse cx="94" cy="322" rx="8" ry="4" fill="url(#tree-shadow)" /><circle cx="94" cy="314" r="5" fill="url(#leaves-lvl2)" />
     <ellipse cx="238" cy="274" rx="9.92" ry="4.96" fill="url(#tree-shadow)" /><circle cx="238" cy="266" r="6.2" fill="url(#leaves-lvl2)" />
@@ -1709,10 +1710,10 @@
           <ellipse cx="1316" cy="885" rx="4" ry="2" fill="url(#tree-shadow)" />
           <path d="M 1315,884 C 1315,882 1319,881 1320,884 C 1320,885 1317,885 1315,884 Z" fill="#78716c" />
         
-    <ellipse cx="1294" cy="898" rx="16.799999999999997" ry="8.399999999999999" fill="url(#tree-shadow)" />
-    <path d="M 1290.16,896 L 1294,897.92 L 1294,872.7199999999999 L 1290.16,870.8 Z" fill="url(#redwood-trunk)" />
-    <path d="M 1294,897.92 L 1297.84,896 L 1297.84,870.8 L 1294,872.7199999999999 Z" fill="#5D3320" />
-    <path d="M 1294,868.88 L 1297.84,870.8 L 1294,872.7199999999999 L 1290.16,870.8 Z" fill="#8C4F35" />
+    <ellipse cx="1294" cy="898" rx="17.759999999999998" ry="8.879999999999999" fill="url(#tree-shadow)" />
+    <path d="M 1290.16,896 L 1294,897.92 L 1294,871.28 L 1290.16,869.36 Z" fill="url(#redwood-trunk)" />
+    <path d="M 1294,897.92 L 1297.84,896 L 1297.84,869.36 L 1294,871.28 Z" fill="#5D3320" />
+    <path d="M 1294,867.44 L 1297.84,869.36 L 1294,871.28 L 1290.16,869.36 Z" fill="#8C4F35" />
   
     <ellipse cx="1270" cy="910" rx="12" ry="6" fill="url(#tree-shadow)" />
     <path d="M 1266.16,908 L 1270,909.92 L 1270,891.92 L 1266.16,890 Z" fill="url(#redwood-trunk)" />
@@ -1750,15 +1751,10 @@
     <path d="M 1318,873.6800000000001 L 1321.84,875.6 L 1318,877.52 L 1314.16,875.6 Z" fill="#8C4F35" />
   
     <ellipse cx="1294" cy="922" rx="21.6" ry="10.8" fill="url(#tree-shadow)" />
-    <path d="M 1290.16,920 L 1294,921.92 L 1294,871.52 L 1290.16,869.6 Z" fill="url(#redwood-trunk)" />
-    <path d="M 1294,921.92 L 1297.84,920 L 1297.84,869.6 L 1294,871.52 Z" fill="#5D3320" />
-    <path d="M 1294,867.6800000000001 L 1297.84,869.6 L 1294,871.52 L 1290.16,869.6 Z" fill="#8C4F35" />
+    <path d="M 1290.16,920 L 1294,921.92 L 1294,889.52 L 1290.16,887.6 Z" fill="url(#redwood-trunk)" />
+    <path d="M 1294,921.92 L 1297.84,920 L 1297.84,887.6 L 1294,889.52 Z" fill="#5D3320" />
+    <path d="M 1294,885.6800000000001 L 1297.84,887.6 L 1294,889.52 L 1290.16,887.6 Z" fill="#8C4F35" />
   
-          <path d="M 1279.6,875.36 C 1279.6,855.2 1294,840.8000000000001 1294,840.8000000000001 C 1294,840.8000000000001 1308.4,855.2 1308.4,875.36 C 1308.4,886.88 1279.6,886.88 1279.6,875.36 Z" 
-                fill="url(#leaves-sequoia)" />
-          <path d="M 1294,840.8000000000001 C 1294,840.8000000000001 1308.4,855.2 1308.4,875.36 C 1308.4,886.88 1294,886.88 L 1294,840.8000000000001 Z" 
-                fill="#000000" opacity="0.18" />
-        
     <ellipse cx="1270" cy="934" rx="21.6" ry="10.8" fill="url(#tree-shadow)" />
     <path d="M 1266.16,932 L 1270,933.92 L 1270,883.52 L 1266.16,881.6 Z" fill="url(#redwood-trunk)" />
     <path d="M 1270,933.92 L 1273.84,932 L 1273.84,881.6 L 1270,883.52 Z" fill="#5D3320" />
@@ -1817,6 +1813,8 @@
           <circle cx="1290.4" cy="908" r="15.12" fill="#ffffff" opacity="0.08" />
         
     <ellipse cx="1462" cy="886" rx="14.4" ry="7.2" fill="url(#tree-shadow)" /><circle cx="1462" cy="878" r="9" fill="url(#leaves-lvl2)" />
+    <ellipse cx="1438" cy="898" rx="14.4" ry="7.2" fill="url(#tree-shadow)" /><circle cx="1438" cy="890" r="9" fill="url(#leaves-lvl2)" />
+    <ellipse cx="1414" cy="910" rx="14.4" ry="7.2" fill="url(#tree-shadow)" /><circle cx="1414" cy="902" r="9" fill="url(#leaves-lvl2)" />
   </g>
 
   <!-- Legend (Activity Level) -->
